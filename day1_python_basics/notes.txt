@@ -1,0 +1,3 @@
+Day 1 of my ML internship
+Learned Git and GitHub
+Learned Python basics
