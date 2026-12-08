@@ -1,0 +1,4 @@
+Day 2 of my ML internship
+Learned Git branches
+Learned Python OOP
+Learned exception and file handling
