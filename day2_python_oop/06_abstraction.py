@@ -45,4 +45,4 @@ for shape in shapes:
 try:
     shape = Shape()
 except TypeError:
-    print('Cannot create a object of an abstract class')
+    print('Cannot create an object of an abstract class')
