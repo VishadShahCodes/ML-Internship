@@ -58,3 +58,55 @@ Also learned:
 - OOP: classes, objects, constructors, inheritance, encapsulation and polymorphism
 - Error handling (`try`, `except`)
 - File handling
+
+Code: `day1_python_basics/`
+
+### Day 2 - 8 December 2026
+
+#### Git Branches
+
+Concepts:
+- Branches keep different kinds of work separate
+- Branch naming: lowercase with hyphens, with a prefix like `feature/`, `fix/` or `docs/`
+- Commit messages: start with a verb (Add, Fix, Update, Remove) and keep them short
+- Stash: save unfinished work without committing it
+
+Commands:
+| Command | What it does |
+|---|---|
+| `git branch` | List branches |
+| `git switch -c <name>` | Create a new branch and move to it |
+| `git switch <name>` | Move to an existing branch |
+| `git push -u origin <name>` | Upload a new branch to GitHub |
+| `git pull` | Download the latest changes for the current branch |
+| `git stash` / `git stash pop` | Save unfinished changes / bring them back |
+
+Branches in this repository:
+| Branch | Used for |
+|---|---|
+| `main` | README and overview |
+| `python` | Python practice programs |
+| `machine-learning` | Machine learning work |
+
+Notes: `GIT_COMMANDS.md`
+
+#### Python OOP
+- Class and object
+- Constructor (`__init__`) and `__str__`
+- Inheritance and `super()`
+- Encapsulation (private variables with `__`)
+- Polymorphism
+- Abstraction (`ABC` and `@abstractmethod`)
+
+#### Exception Handling
+- `try`, `except`, `else`, `finally`
+- Handling specific errors (`ValueError`, `ZeroDivisionError`, `TypeError`, `AttributeError`, `FileNotFoundError`)
+- Raising errors with `raise`
+
+#### File Handling
+- Opening files with `open()` and `with`
+- File modes: read (`r`), write (`w`), append (`a`)
+- Reading a whole file and reading line by line
+- Writing and appending to a file
+
+Code: `day2_python_oop/`
