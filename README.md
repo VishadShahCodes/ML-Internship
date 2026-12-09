@@ -23,3 +23,8 @@ to training and evaluating real machine learning models.
 - Git: branches, switch, stash, branch naming, commit messages
 - Python: OOP (class, constructor, inheritance, encapsulation, polymorphism, abstraction), exception and file handling
 - Code: [day2_python_oop](https://github.com/VishadShahCodes/ML-Internship/tree/python/day2_python_oop), notes: [GIT_COMMANDS.md](https://github.com/VishadShahCodes/ML-Internship/blob/python/GIT_COMMANDS.md)
+
+**Day 3 - 9 Dec 2026**
+- Concepts: mean, median, mode, variance, std; AI vs ML vs DL, computer vision, transformers; types of data; ML life cycle
+- Data: overview of the Kaggle Superstore dataset (data types, statistics, charts, key findings)
+- Code: [superstore_overview.ipynb](https://github.com/VishadShahCodes/ML-Internship/blob/machine-learning/Superstore/superstore_overview.ipynb)
