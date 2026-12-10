@@ -24,10 +24,10 @@ Folder: [EDA_time_series](EDA_time_series) (uses the Superstore dataset)
 |---|---|
 | `01_dataset_structure.ipynb` | Understanding the dataset and its structure |
 | `02_visualization_and_outliers.ipynb` | Visualizing data, outliers (box plot, IQR, Z-score) |
-| `03_balanced_vs_imbalanced_classes.ipynb` | Balanced vs imbalanced classes, oversampling, SMOTE |
-| `04_unnecessary_columns.ipynb` | Constant, ID and repeated columns, data leakage |
-| `05_feature_engineering.ipynb` | Date, money, binned, lag and rolling features |
+| `03_balanced_vs_imbalanced_classes.ipynb` | Balanced vs imbalanced classes, oversampling, undersampling, stratified split |
+| `04_unnecessary_columns.ipynb` | Constant, ID and repeated columns |
+| `05_feature_engineering.ipynb` | Date, shipping, price, discount level and previous month features, one-hot encoding |
 | `06_missing_values_and_duplicates.ipynb` | Missing values, filling methods, duplicates |
 | `07_trends_and_seasonality.ipynb` | Trend, seasonality, decomposition |
 | `08_correlations.ipynb` | Pearson and Spearman correlation, relationships |
-| `09_extra_eda_concepts.ipynb` | Skewness, autocorrelation, stationarity, time-based split, scaling |
+| `09_extra_eda_concepts.ipynb` | Skewness, log transform, pair plot, autocorrelation, time-based split, scaling |
