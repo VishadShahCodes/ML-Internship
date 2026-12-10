@@ -31,5 +31,5 @@ to training and evaluating real machine learning models.
 
 **Day 4 - 10 Dec 2026**
 - EDA: dataset structure, outliers, imbalanced classes, unnecessary columns, feature engineering, missing values and duplicates
-- Time-series: trends, seasonality, correlations, skewness, autocorrelation, stationarity
+- Time-series: trends, seasonality, correlations, skewness, autocorrelation, time-based split
 - Code: [EDA_time_series](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/EDA_time_series)
