@@ -28,3 +28,8 @@ to training and evaluating real machine learning models.
 - Concepts: mean, median, mode, variance, std; AI vs ML vs DL, computer vision, transformers; types of data; ML life cycle
 - Data: overview of the Kaggle Superstore dataset (data types, statistics, charts, key findings)
 - Code: [superstore_overview.ipynb](https://github.com/VishadShahCodes/ML-Internship/blob/machine-learning/Superstore/superstore_overview.ipynb)
+
+**Day 4 - 10 Dec 2026**
+- EDA: dataset structure, outliers, imbalanced classes, unnecessary columns, feature engineering, missing values and duplicates
+- Time-series: trends, seasonality, correlations, skewness, autocorrelation, stationarity
+- Code: [EDA_time_series](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/EDA_time_series)
