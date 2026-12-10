@@ -2,13 +2,16 @@
 
 Machine learning work from my ML internship.
 
+## Dataset
+Datasets are not uploaded to GitHub (they are in `.gitignore`).
+To run the notebooks, download the [Superstore dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final) from Kaggle and save it as `Superstore/Sample - Superstore.csv`.
+
 ## Day 3 - Superstore Dataset Overview
 Folder: [Superstore](Superstore)
 
 | File | What it is |
 |---|---|
-| `Sample - Superstore.csv` | [Superstore dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final) from Kaggle (9,994 orders, 21 columns) |
-| `superstore_overview.ipynb` | Overview notebook |
+| `superstore_overview.ipynb` | Overview notebook (9,994 orders, 21 columns) |
 
 What the notebook covers:
 - Size, columns, data types, missing values
