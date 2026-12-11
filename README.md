@@ -30,3 +30,17 @@ Folder: [EDA_time_series](EDA_time_series) (uses the Superstore dataset)
 | `07_trends_and_seasonality.ipynb` | Trend, seasonality, decomposition |
 | `08_correlations.ipynb` | Pearson and Spearman correlation, relationships |
 | `09_extra_eda_concepts.ipynb` | Skewness, log transform, pair plot, autocorrelation, time-based split, scaling |
+
+## Day 5 - ML Concepts
+Folder: [ML_concepts](ML_concepts)
+
+| Notebook | Topic |
+|---|---|
+| `01_encoding_methods.ipynb` | Label, one-hot and ordinal encoding |
+| `02_overfitting_and_underfitting.ipynb` | Underfitting vs overfitting, cross-validation |
+| `03_batch_size_and_epoch.ipynb` | Batches per epoch, effect of batch size and epochs |
+| `04_train_test_split.ipynb` | Train, validation and test sets |
+| `05_learning_rate.ipynb` | Gradient descent, small vs large learning rate |
+| `06_bias_variance_tradeoff.ipynb` | Train vs test error as model complexity grows |
+| `07_feature_scaling.ipynb` | Standardization, normalization, effect on KNN |
+| `08_model_evaluation.ipynb` | Confusion matrix, accuracy, precision, recall, F1 |
