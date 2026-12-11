@@ -33,3 +33,8 @@ to training and evaluating real machine learning models.
 - EDA: dataset structure, outliers, imbalanced classes, unnecessary columns, feature engineering, missing values and duplicates
 - Time-series: trends, seasonality, correlations, skewness, autocorrelation, time-based split
 - Code: [EDA_time_series](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/EDA_time_series)
+
+**Day 5 - 11 Dec 2026**
+- ML concepts: encoding, overfitting and underfitting, batch size and epoch, train-validation-test split, learning rate
+- Bias-variance trade-off, feature scaling, model evaluation with confusion matrix, precision, recall and F1
+- Code: [ML_concepts](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/ML_concepts)
