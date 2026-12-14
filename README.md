@@ -38,3 +38,8 @@ to training and evaluating real machine learning models.
 - ML concepts: encoding, overfitting and underfitting, batch size and epoch, train-validation-test split, learning rate
 - Bias-variance trade-off, feature scaling, model evaluation with confusion matrix, precision, recall and F1
 - Code: [ML_concepts](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/ML_concepts)
+
+**Day 6 - 14 Dec 2026**
+- Regression metrics: loss vs cost function, MAE, MSE, RMSE, R2 score
+- Model parameters vs hyperparameters, tuning with GridSearchCV
+- Code: [model_training_and_evaluation](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/model_training_and_evaluation)
