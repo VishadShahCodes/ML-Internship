@@ -44,3 +44,15 @@ Folder: [ML_concepts](ML_concepts)
 | `06_bias_variance_tradeoff.ipynb` | Train vs test error as model complexity grows |
 | `07_feature_scaling.ipynb` | Standardization, normalization, effect on KNN |
 | `08_model_evaluation.ipynb` | Confusion matrix, accuracy, precision, recall, F1 |
+
+## Day 6 - Model Training and Evaluation
+Folder: [model_training_and_evaluation](model_training_and_evaluation)
+
+| Notebook | Topic |
+|---|---|
+| `01_loss_vs_cost_function.ipynb` | Loss of one row vs average cost |
+| `02_mae.ipynb` | Mean Absolute Error |
+| `03_mse.ipynb` | Mean Squared Error, effect of big errors |
+| `04_rmse.ipynb` | Root Mean Squared Error |
+| `05_r2_score.ipynb` | R2 score, good vs bad predictions |
+| `06_parameters_vs_hyperparameters.ipynb` | Learned parameters vs chosen hyperparameters, GridSearchCV |
