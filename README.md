@@ -56,3 +56,25 @@ Folder: [model_training_and_evaluation](model_training_and_evaluation)
 | `04_rmse.ipynb` | Root Mean Squared Error |
 | `05_r2_score.ipynb` | R2 score, good vs bad predictions |
 | `06_parameters_vs_hyperparameters.ipynb` | Learned parameters vs chosen hyperparameters, GridSearchCV |
+
+## Day 7 - Classification Algorithms
+Folder: [Classification_concepts](Classification_concepts) (Kaggle diabetes dataset)
+
+| Notebook | Topic |
+|---|---|
+| `01_dataset_overview.ipynb` | Duplicates, zeros as missing values, class counts |
+| `02_knn.ipynb` | KNN, choosing k with cross-validation |
+| `03_naive_bayes.ipynb` | Gaussian Naive Bayes, probabilities, spam filter with Multinomial NB |
+| `04_logistic_regression.ipynb` | Sigmoid, feature weights, changing the threshold |
+
+## Day 8 - Decision Tree and Random Forest
+Folder: [Decision_tree_and_random_forest](Decision_tree_and_random_forest) (Kaggle diabetes dataset)
+
+| Notebook | Topic |
+|---|---|
+| `01_gini_and_entropy.ipynb` | Gini impurity, entropy, information gain |
+| `02_decision_tree.ipynb` | Training, plotting the tree, rules, feature importance |
+| `03_tree_tuning.ipynb` | max_depth, min_samples_leaf, pruning, GridSearchCV |
+| `04_random_forest.ipynb` | Bootstrap, tree voting, out-of-bag score, n_estimators |
+| `05_tree_regression.ipynb` | Decision tree and random forest regressors |
+| `06_comparison.ipynb` | Decision tree vs random forest vs logistic regression |
