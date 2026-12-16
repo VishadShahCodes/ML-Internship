@@ -43,3 +43,13 @@ to training and evaluating real machine learning models.
 - Regression metrics: loss vs cost function, MAE, MSE, RMSE, R2 score
 - Model parameters vs hyperparameters, tuning with GridSearchCV
 - Code: [model_training_and_evaluation](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/model_training_and_evaluation)
+
+**Day 7 - 15 Dec 2026**
+- Classification: KNN, Naive Bayes (Gaussian and Multinomial), Logistic Regression on the Kaggle diabetes dataset
+- Choosing k with cross-validation, sigmoid and threshold, when to use which algorithm
+- Code: [Classification_concepts](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Classification_concepts)
+
+**Day 8 - 16 Dec 2026**
+- Decision tree: Gini, entropy, information gain, plotting the tree, feature importance, pruning and tuning
+- Random forest: bootstrap, bagging, tree voting, out-of-bag score, regression with trees, comparison with logistic regression
+- Code: [Decision_tree_and_random_forest](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Decision_tree_and_random_forest)
