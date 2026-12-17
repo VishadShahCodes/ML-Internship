@@ -50,6 +50,11 @@ to training and evaluating real machine learning models.
 - Code: [Classification_concepts](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Classification_concepts)
 
 **Day 8 - 16 Dec 2026**
-- Decision tree: Gini, entropy, information gain, plotting the tree, feature importance, pruning and tuning
+- Decision tree: Gini, entropy, information gain, plotting the tree, feature importance
+- Overfitting in trees, pruning, tuning with max_depth, min_samples_leaf and GridSearchCV
+- Code: [Decision_tree_and_random_forest](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Decision_tree_and_random_forest) (notebooks 01-03)
+
+**Day 9 - 17 Dec 2026**
 - Random forest: bootstrap, bagging, tree voting, out-of-bag score, regression with trees, comparison with logistic regression
-- Code: [Decision_tree_and_random_forest](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Decision_tree_and_random_forest)
+- Practice on a new Kaggle dataset (Play Tennis): missing values, one-hot encoding, information gain, decision tree vs random forest
+- Code: [Decision_tree_and_random_forest](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Decision_tree_and_random_forest) (notebooks 04-07)
