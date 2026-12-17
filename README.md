@@ -67,7 +67,7 @@ Folder: [Classification_concepts](Classification_concepts) (Kaggle diabetes data
 | `03_naive_bayes.ipynb` | Gaussian Naive Bayes, probabilities, spam filter with Multinomial NB |
 | `04_logistic_regression.ipynb` | Sigmoid, feature weights, changing the threshold |
 
-## Day 8 - Decision Tree and Random Forest
+## Day 8 - Decision Tree
 Folder: [Decision_tree_and_random_forest](Decision_tree_and_random_forest) (Kaggle diabetes dataset)
 
 | Notebook | Topic |
@@ -75,6 +75,13 @@ Folder: [Decision_tree_and_random_forest](Decision_tree_and_random_forest) (Kagg
 | `01_gini_and_entropy.ipynb` | Gini impurity, entropy, information gain |
 | `02_decision_tree.ipynb` | Training, plotting the tree, rules, feature importance |
 | `03_tree_tuning.ipynb` | max_depth, min_samples_leaf, pruning, GridSearchCV |
+
+## Day 9 - Random Forest
+Folder: [Decision_tree_and_random_forest](Decision_tree_and_random_forest) (Kaggle diabetes and Play Tennis datasets)
+
+| Notebook | Topic |
+|---|---|
 | `04_random_forest.ipynb` | Bootstrap, tree voting, out-of-bag score, n_estimators |
 | `05_tree_regression.ipynb` | Decision tree and random forest regressors |
 | `06_comparison.ipynb` | Decision tree vs random forest vs logistic regression |
+| `07_play_tennis.ipynb` | Decision tree and random forest on the Play Tennis dataset |
