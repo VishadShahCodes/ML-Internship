@@ -58,3 +58,8 @@ to training and evaluating real machine learning models.
 - Random forest: bootstrap, bagging, tree voting, out-of-bag score, regression with trees, comparison with logistic regression
 - Practice on a new Kaggle dataset (Play Tennis): missing values, one-hot encoding, information gain, decision tree vs random forest
 - Code: [Decision_tree_and_random_forest](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Decision_tree_and_random_forest) (notebooks 04-07)
+
+**Day 10 - 18 Dec 2026**
+- Regression: simple and multiple linear regression, Ridge (L2), Lasso (L1) and ElasticNet on a housing price dataset
+- Feature scaling, effect of alpha and l1_ratio on the weights, tuning with GridSearchCV, MAE, RMSE and R2
+- Code: [Regression_concepts](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Regression_concepts)
