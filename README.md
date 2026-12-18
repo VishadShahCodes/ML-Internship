@@ -85,3 +85,13 @@ Folder: [Decision_tree_and_random_forest](Decision_tree_and_random_forest) (Kagg
 | `05_tree_regression.ipynb` | Decision tree and random forest regressors |
 | `06_comparison.ipynb` | Decision tree vs random forest vs logistic regression |
 | `07_play_tennis.ipynb` | Decision tree and random forest on the Play Tennis dataset |
+
+## Day 10 - Regression Algorithms
+Folder: [Regression_concepts](Regression_concepts) (Housing price dataset)
+
+| Notebook | Topic |
+|---|---|
+| `01_linear_regression.ipynb` | Simple and multiple linear regression, weights, MAE, RMSE, R2 |
+| `02_ridge_regression.ipynb` | L2 penalty, effect of alpha, GridSearchCV |
+| `03_lasso_regression.ipynb` | L1 penalty, features removed by Lasso, GridSearchCV |
+| `04_elasticnet.ipynb` | L1 and L2 together, alpha and l1_ratio, GridSearchCV |
