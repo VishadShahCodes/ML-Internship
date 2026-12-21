@@ -63,3 +63,8 @@ to training and evaluating real machine learning models.
 - Regression: simple and multiple linear regression, Ridge (L2), Lasso (L1) and ElasticNet on a housing price dataset
 - Feature scaling, effect of alpha and l1_ratio on the weights, tuning with GridSearchCV, MAE, RMSE and R2
 - Code: [Regression_concepts](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Regression_concepts)
+
+**Day 11 - 21 Dec 2026**
+- Decision tree regression on the Housing price dataset: splitting by squared error, each leaf predicts the average price
+- Overfitting of an unlimited tree, tuning max_depth and min_samples_leaf with GridSearchCV, tree rules and feature importance
+- Code: [SVM_and_decision_tree_regression](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/SVM_and_decision_tree_regression)
