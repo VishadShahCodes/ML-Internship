@@ -95,3 +95,10 @@ Folder: [Regression_concepts](Regression_concepts) (Housing price dataset)
 | `02_ridge_regression.ipynb` | L2 penalty, effect of alpha, GridSearchCV |
 | `03_lasso_regression.ipynb` | L1 penalty, features removed by Lasso, GridSearchCV |
 | `04_elasticnet.ipynb` | L1 and L2 together, alpha and l1_ratio, GridSearchCV |
+
+## Day 11 - Decision Tree Regression
+Folder: [SVM_and_decision_tree_regression](SVM_and_decision_tree_regression) (Housing price dataset)
+
+| Notebook | Topic |
+|---|---|
+| `04_decision_tree_regression.ipynb` | Splitting by squared error, max_depth, min_samples_leaf, tree rules, feature importance |
