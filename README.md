@@ -68,3 +68,8 @@ to training and evaluating real machine learning models.
 - Decision tree regression on the Housing price dataset: splitting by squared error, each leaf predicts the average price
 - Overfitting of an unlimited tree, tuning max_depth and min_samples_leaf with GridSearchCV, tree rules and feature importance
 - Code: [SVM_and_decision_tree_regression](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/SVM_and_decision_tree_regression)
+
+**Day 12 - 22 Dec 2026**
+- SVM classification on the Kaggle Breast Cancer dataset: margin, support vectors, effect of C, kernels (linear, RBF, polynomial, sigmoid) and gamma
+- SVM regression (SVR) on the Housing price dataset: epsilon tube, tuning C, epsilon and gamma with GridSearchCV
+- Code: [SVM_and_decision_tree_regression](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/SVM_and_decision_tree_regression)
