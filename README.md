@@ -102,3 +102,12 @@ Folder: [SVM_and_decision_tree_regression](SVM_and_decision_tree_regression) (Ho
 | Notebook | Topic |
 |---|---|
 | `04_decision_tree_regression.ipynb` | Splitting by squared error, max_depth, min_samples_leaf, tree rules, feature importance |
+
+## Day 12 - SVM
+Folder: [SVM_and_decision_tree_regression](SVM_and_decision_tree_regression) (Kaggle Breast Cancer Wisconsin and Housing price datasets)
+
+| Notebook | Topic |
+|---|---|
+| `01_svm_classification.ipynb` | Linear SVM, margin, support vectors, effect of C |
+| `02_svm_kernels.ipynb` | Linear, RBF, polynomial and sigmoid kernels, gamma, GridSearchCV |
+| `03_svm_regression.ipynb` | SVR, epsilon tube, C and epsilon, GridSearchCV |
