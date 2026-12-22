@@ -70,6 +70,6 @@ to training and evaluating real machine learning models.
 - Code: [SVM_and_decision_tree_regression](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/SVM_and_decision_tree_regression)
 
 **Day 12 - 22 Dec 2026**
-- SVM classification on the Kaggle Breast Cancer dataset: margin, support vectors, effect of C, kernels (linear, RBF, polynomial, sigmoid) and gamma
+- SVM classification on the Kaggle Breast Cancer dataset: margin, support vectors, effect of C, kernels (linear, RBF, polynomial, sigmoid) and gamma, best kernel RBF with 97.4% test accuracy
 - SVM regression (SVR) on the Housing price dataset: epsilon tube, tuning C, epsilon and gamma with GridSearchCV
 - Code: [SVM_and_decision_tree_regression](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/SVM_and_decision_tree_regression)
