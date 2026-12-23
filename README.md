@@ -73,3 +73,8 @@ to training and evaluating real machine learning models.
 - SVM classification on the Kaggle Breast Cancer dataset: margin, support vectors, effect of C, kernels (linear, RBF, polynomial, sigmoid) and gamma, best kernel RBF with 97.4% test accuracy
 - SVM regression (SVR) on the Housing price dataset: epsilon tube, tuning C, epsilon and gamma with GridSearchCV
 - Code: [SVM_and_decision_tree_regression](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/SVM_and_decision_tree_regression)
+
+**Day 13 - 23 Dec 2026**
+- Transformers: tokens, embeddings, positional encoding, self attention (Query, Key, Value), multi-head attention and the transformer block in PyTorch
+- LLM basics: encoder vs decoder (BERT vs GPT), pretraining, fine-tuning, next token prediction, temperature and context window
+- Code: [Transformers](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Transformers)
