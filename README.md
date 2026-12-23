@@ -111,3 +111,44 @@ Folder: [SVM_and_decision_tree_regression](SVM_and_decision_tree_regression) (Ka
 | `01_svm_classification.ipynb` | Linear SVM, margin, support vectors, effect of C |
 | `02_svm_kernels.ipynb` | Linear, RBF, polynomial and sigmoid kernels, gamma, GridSearchCV |
 | `03_svm_regression.ipynb` | SVR, epsilon tube, C and epsilon, GridSearchCV |
+
+## Day 13 - Transformers
+Folder: [Transformers](Transformers) (small example sentences, no dataset)
+
+| Notebook | Topic |
+|---|---|
+| `01_tokens_and_embeddings.ipynb` | Tokens, vocabulary, embeddings, positional encoding |
+| `02_self_attention.ipynb` | Scores, softmax, attention weights, Query/Key/Value, mask, multi-head attention |
+| `03_transformer_block.ipynb` | Attention, add and normalize, feed forward, stacking blocks, word order |
+
+### Transformer basics
+A transformer is a neural network that reads all the words of a sentence together and uses attention to find which words are important for each other. It was introduced in the 2017 paper [Attention Is All You Need](https://arxiv.org/abs/1706.03762).
+
+| Term | Meaning |
+|---|---|
+| Token | A word or a piece of a word |
+| Embedding | A list of numbers that represents a token |
+| Positional encoding | Tells the model the order of the words |
+| Self attention | Each word looks at the other words to understand the context |
+| Query, Key, Value | What a word is looking for, what a word offers, the information it gives |
+| Multi-head attention | Many attentions running together, each can learn a different relation |
+| Feed forward | A small neural network applied to each word after attention |
+| Add and normalize | Adds the input back and keeps the numbers stable |
+| Mask | Stops a word from looking at the next words |
+
+Attention formula: `Attention(Q, K, V) = softmax(Q x K^T / sqrt(d)) x V`, where `d` is the size of the key vector
+
+| Type | Reads | Used for | Example |
+|---|---|---|---|
+| Encoder | The full sentence | Understanding text, classification | BERT |
+| Decoder | Only the previous words | Generating text | GPT |
+| Encoder-decoder | The full input, then generates the output | Translation, summarization | T5 |
+
+### From transformer to LLM
+- An LLM (Large Language Model) is a very large transformer trained on a huge amount of text
+- Steps: text -> tokens -> embeddings + position -> many transformer blocks -> probability of the next token
+- Pretraining: the model learns to predict the next token
+- Fine-tuning: the pretrained model is trained further for a specific task or to follow instructions
+- Temperature: low gives safer text, high gives more random text
+- Context window: the maximum number of tokens the model can read at once
+- Hallucination: the model can give a wrong answer confidently
