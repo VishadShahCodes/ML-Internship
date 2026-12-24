@@ -78,3 +78,8 @@ to training and evaluating real machine learning models.
 - Transformers: tokens, embeddings, positional encoding, self attention (Query, Key, Value), multi-head attention and the transformer block in PyTorch
 - LLM basics: encoder vs decoder (BERT vs GPT), pretraining, fine-tuning, next token prediction, temperature and context window
 - Code: [Transformers](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Transformers)
+
+**Day 14 - 24 Dec 2026**
+- Hyperparameter tuning of a Random Forest on the Kaggle Breast Cancer dataset: GridSearchCV, RandomizedSearchCV and BayesSearchCV (scikit-optimize)
+- Tuned n_estimators, max_depth and min_samples_leaf with 5-fold cross validation, checked the best model on the test data
+- Code: [Hyperparameter_tuning](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Hyperparameter_tuning)
