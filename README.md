@@ -152,3 +152,12 @@ Attention formula: `Attention(Q, K, V) = softmax(Q x K^T / sqrt(d)) x V`, where 
 - Temperature: low gives safer text, high gives more random text
 - Context window: the maximum number of tokens the model can read at once
 - Hallucination: the model can give a wrong answer confidently
+
+## Day 14 - Hyperparameter Tuning
+Folder: [Hyperparameter_tuning](Hyperparameter_tuning) (Random Forest on the Kaggle Breast Cancer Wisconsin dataset)
+
+| Notebook | Topic |
+|---|---|
+| `01_grid_search_cv.ipynb` | GridSearchCV: tries every combination |
+| `02_random_search_cv.ipynb` | RandomizedSearchCV: tries a fixed number of random combinations |
+| `03_bayes_search_cv.ipynb` | BayesSearchCV: uses earlier results to choose the next combination (needs `pip install scikit-optimize`) |
