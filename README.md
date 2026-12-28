@@ -161,3 +161,12 @@ Folder: [Hyperparameter_tuning](Hyperparameter_tuning) (Random Forest on the Kag
 | `01_grid_search_cv.ipynb` | GridSearchCV: tries every combination |
 | `02_random_search_cv.ipynb` | RandomizedSearchCV: tries a fixed number of random combinations |
 | `03_bayes_search_cv.ipynb` | BayesSearchCV: uses earlier results to choose the next combination (needs `pip install scikit-optimize`) |
+
+## Day 15 - Clustering
+Folder: [Clustering](Clustering) (Kaggle Mall Customers dataset)
+
+| Notebook | Topic |
+|---|---|
+| `01_kmeans.ipynb` | Elbow method, silhouette score, cluster centers, average customer of each cluster |
+| `02_hierarchical_clustering.ipynb` | Dendrogram, linkage methods, choosing the number of clusters |
+| `03_dbscan.ipynb` | eps, min_samples, noise points, curved groups |
