@@ -83,3 +83,8 @@ to training and evaluating real machine learning models.
 - Hyperparameter tuning of a Random Forest on the Kaggle Breast Cancer dataset: GridSearchCV, RandomizedSearchCV and BayesSearchCV (scikit-optimize)
 - Tuned n_estimators, max_depth and min_samples_leaf with 5-fold cross validation, checked the best model on the test data
 - Code: [Hyperparameter_tuning](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Hyperparameter_tuning)
+
+**Day 15 - 28 Dec 2026**
+- Clustering (unsupervised learning) on the Kaggle Mall Customers dataset: K-Means with elbow method and silhouette score, hierarchical clustering with dendrogram
+- DBSCAN: eps, min_samples and noise points, curved groups that K-Means cannot separate
+- Code: [Clustering](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Clustering)
