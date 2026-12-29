@@ -176,6 +176,8 @@ Folder: [Cross_validation](Cross_validation) (Kaggle Breast Cancer Wisconsin dat
 
 | Notebook | Topic |
 |---|---|
-| `01_k_fold.ipynb` | One split vs many, K-Fold, Stratified K-Fold, number of folds, Repeated K-Fold |
-| `02_leave_one_out.ipynb` | Leave One Out: test on 1 row, train on all the others |
-| `03_time_series_split.ipynb` | Train on the past and test on the future, why shuffling is wrong for dates |
+| `01_hold_out.ipynb` | Split the data once into train and test, different test sizes |
+| `02_k_fold.ipynb` | Split into K parts, each part is the test set once, number of folds |
+| `03_stratified_k_fold.ipynb` | K-Fold with the same class balance in every fold |
+| `04_leave_one_out.ipynb` | Test on 1 row, train on all the others |
+| `05_time_series_split.ipynb` | Train on the past and test on the future, why shuffling is wrong for dates |
