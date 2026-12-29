@@ -88,3 +88,8 @@ to training and evaluating real machine learning models.
 - Clustering (unsupervised learning) on the Kaggle Mall Customers dataset: K-Means with elbow method and silhouette score, hierarchical clustering with dendrogram
 - DBSCAN: eps, min_samples and noise points, curved groups that K-Means cannot separate
 - Code: [Clustering](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Clustering)
+
+**Day 16 - 29 Dec 2026**
+- Cross validation: K-Fold, Stratified K-Fold, Repeated K-Fold and Leave One Out with an SVM on the Kaggle Breast Cancer dataset
+- Time Series Split on a monthly sales example: train on the past, test on the future, and why shuffling gives a score that is too good
+- Code: [Cross_validation](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Cross_validation)
