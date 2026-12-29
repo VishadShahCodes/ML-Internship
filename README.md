@@ -181,3 +181,12 @@ Folder: [Cross_validation](Cross_validation) (Kaggle Breast Cancer Wisconsin dat
 | `03_stratified_k_fold.ipynb` | K-Fold with the same class balance in every fold |
 | `04_leave_one_out.ipynb` | Test on 1 row, train on all the others |
 | `05_time_series_split.ipynb` | Train on the past and test on the future, why shuffling is wrong for dates |
+
+## Day 17 - Vectorization
+Folder: [Vectorization](Vectorization) (Kaggle SMS Spam Collection dataset)
+
+| Notebook | Topic |
+|---|---|
+| `01_count_vectorizer.ipynb` | Word counts, stop words, n-grams, spam model |
+| `02_tfidf.ipynb` | TF, IDF and TF-IDF step by step, most important words, spam model |
+| `03_bert_vectorization.ipynb` | Sentence vectors with a small BERT model, similar messages, spam model (needs `pip install sentence-transformers`) |
