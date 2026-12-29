@@ -170,3 +170,12 @@ Folder: [Clustering](Clustering) (Kaggle Mall Customers dataset)
 | `01_kmeans.ipynb` | Elbow method, silhouette score, cluster centers, average customer of each cluster |
 | `02_hierarchical_clustering.ipynb` | Dendrogram, linkage methods, choosing the number of clusters |
 | `03_dbscan.ipynb` | eps, min_samples, noise points, curved groups |
+
+## Day 16 - Cross Validation
+Folder: [Cross_validation](Cross_validation) (Kaggle Breast Cancer Wisconsin dataset and a small monthly sales example)
+
+| Notebook | Topic |
+|---|---|
+| `01_k_fold.ipynb` | One split vs many, K-Fold, Stratified K-Fold, number of folds, Repeated K-Fold |
+| `02_leave_one_out.ipynb` | Leave One Out: test on 1 row, train on all the others |
+| `03_time_series_split.ipynb` | Train on the past and test on the future, why shuffling is wrong for dates |
