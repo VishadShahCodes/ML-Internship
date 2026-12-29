@@ -93,3 +93,8 @@ to training and evaluating real machine learning models.
 - Cross validation: Hold Out, K-Fold, Stratified K-Fold and Leave One Out with an SVM on the Kaggle Breast Cancer dataset
 - Time Series Split on a monthly sales example: train on the past, test on the future, and why shuffling gives a score that is too good
 - Code: [Cross_validation](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Cross_validation)
+
+**Day 17 - 29 Dec 2026**
+- Vectorization (text to numbers) on the Kaggle SMS Spam Collection dataset: Count Vectorizer with stop words and n-grams, TF-IDF worked out step by step
+- BERT sentence vectors: finding messages with a similar meaning, and a spam / not spam model with each method
+- Code: [Vectorization](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Vectorization)
