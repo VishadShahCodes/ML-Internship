@@ -98,3 +98,8 @@ to training and evaluating real machine learning models.
 - Vectorization (text to numbers) on the Kaggle SMS Spam Collection dataset: Count Vectorizer with stop words and n-grams, TF-IDF worked out step by step
 - BERT sentence vectors: finding messages with a similar meaning, and a spam / not spam model with each method
 - Code: [Vectorization](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/Vectorization)
+
+**Day 18 - 30 Dec 2026**
+- Asyncio: `async`, `await` and `asyncio.gather()` in a small breakfast example, tea (3 seconds) and toast (2 seconds) made together in 3 seconds
+- Logging to the screen and a file, in a proper folder structure
+- Code: [day18_async_logging](https://github.com/VishadShahCodes/ML-Internship/tree/python/day18_async_logging)
