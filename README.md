@@ -33,5 +33,16 @@ Folder: [day2_python_oop](day2_python_oop)
 | `08_file_handling.py` | Read, write and append modes |
 | `new.py` | Multiple inheritance |
 
+## Day 18 - Async and Logging
+Folder: [day18_async_logging](day18_async_logging)
+
+Run: `python main.py`
+
+| File | Topic |
+|---|---|
+| `main.py` | Runs both tasks together with `asyncio.gather()` |
+| `app/logger.py` | Logging to the screen and to `app.log` |
+| `app/tasks.py` | Two async functions: make tea and make toast |
+
 ## Notes
 - [GIT_COMMANDS.md](GIT_COMMANDS.md) - Git commands for branches, pull, stash, naming and commit messages
