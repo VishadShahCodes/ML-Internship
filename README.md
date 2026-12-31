@@ -198,3 +198,4 @@ Folder: [ML_revision](ML_revision) (UCI Online Shoppers Purchasing Intention dat
 |---|---|
 | `01_eda.ipynb` | Basic EDA: missing values, duplicates, charts, outliers with IQR, purchase rate, page value feature, encoding, findings |
 | `02_decision_tree.ipynb` | Decision tree on the cleaned data, best settings with GridSearchCV, confusion matrix |
+| `03_random_forest.ipynb` | Random forest on the cleaned data, best settings with GridSearchCV, confusion matrix |
