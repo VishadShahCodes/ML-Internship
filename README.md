@@ -107,4 +107,6 @@ to training and evaluating real machine learning models.
 **Day 19 - 31 Dec 2026**
 - ML revision: basic EDA on the Online Shoppers Purchasing Intention dataset, with column types, missing values, duplicates and summary
 - Simple charts: count plots and box plot, and outliers with the IQR method
+- Compared buyers and non-buyers, purchase rate by month, visitor type and weekend
+- Feature engineering (TotalPages, TotalDuration, HasPageValue) and one-hot encoding of Month and VisitorType
 - Code: [ML_revision](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/ML_revision)
