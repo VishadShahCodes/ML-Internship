@@ -190,3 +190,10 @@ Folder: [Vectorization](Vectorization) (Kaggle SMS Spam Collection dataset)
 | `01_count_vectorizer.ipynb` | Word counts, stop words, n-grams, spam model |
 | `02_tfidf.ipynb` | TF, IDF and TF-IDF step by step, most important words, spam model |
 | `03_bert_vectorization.ipynb` | Sentence vectors with a small BERT model, similar messages, spam model (needs `pip install sentence-transformers`) |
+
+## Day 19 - ML Revision
+Folder: [ML_revision](ML_revision) (UCI Online Shoppers Purchasing Intention dataset)
+
+| Notebook | Topic |
+|---|---|
+| `01_eda.ipynb` | Basic EDA: column types, missing values, duplicates, summary, simple charts, outliers with IQR |
