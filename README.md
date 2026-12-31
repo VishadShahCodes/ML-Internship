@@ -110,4 +110,5 @@ to training and evaluating real machine learning models.
 - Compared buyers and non-buyers, purchase rate by month, visitor type and weekend
 - New feature HasPageValue: 56.3% bought with a page value and 3.9% without
 - One-hot encoding of Month and VisitorType, True and False to 1 and 0
+- Decision tree to predict if a visitor will buy, best settings found with GridSearchCV
 - Code: [ML_revision](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/ML_revision)
