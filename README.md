@@ -73,7 +73,7 @@ Folder: [Decision_tree_and_random_forest](Decision_tree_and_random_forest) (Kagg
 | Notebook | Topic |
 |---|---|
 | `01_gini_and_entropy.ipynb` | Gini impurity, entropy, information gain |
-| `02_decision_tree.ipynb` | Training, plotting the tree, rules, feature importance |
+| `02_decision_tree.ipynb` | Decision tree on the cleaned data, best settings with GridSearchCV, confusion matrix |
 | `03_tree_tuning.ipynb` | max_depth, min_samples_leaf, pruning, GridSearchCV |
 
 ## Day 9 - Random Forest
@@ -197,3 +197,4 @@ Folder: [ML_revision](ML_revision) (UCI Online Shoppers Purchasing Intention dat
 | Notebook | Topic |
 |---|---|
 | `01_eda.ipynb` | Basic EDA: missing values, duplicates, charts, outliers with IQR, purchase rate, page value feature, encoding, findings |
+| `02_decision_tree.ipynb` | Decision tree on the cleaned data, best settings with GridSearchCV, confusion matrix |
