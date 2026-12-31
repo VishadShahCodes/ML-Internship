@@ -196,4 +196,4 @@ Folder: [ML_revision](ML_revision) (UCI Online Shoppers Purchasing Intention dat
 
 | Notebook | Topic |
 |---|---|
-| `01_eda.ipynb` | Basic EDA: missing values, duplicates, charts, outliers with IQR, purchase rate, encoding, findings |
+| `01_eda.ipynb` | Basic EDA: missing values, duplicates, charts, outliers with IQR, purchase rate, page value feature, encoding, findings |
