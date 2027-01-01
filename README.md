@@ -112,3 +112,10 @@ to training and evaluating real machine learning models.
 - One-hot encoding of Month and VisitorType, True and False to 1 and 0
 - Decision tree and random forest to predict if a visitor will buy, best settings found with GridSearchCV
 - Code: [ML_revision](https://github.com/VishadShahCodes/ML-Internship/tree/machine-learning/ML_revision)
+
+**Day 20 - 01 Jan 2027**
+- Python and database revision: connecting to SQLite, creating a table, inserting and reading rows
+- ORM with SQLAlchemy: a `Student` class instead of SQL to add, read, update and delete
+- Migrations with Alembic: create the table, add an email column, upgrade and downgrade
+- Why manual SQL is risky in production, with an SQL injection example and the safe query
+- Code: [day20_database](https://github.com/VishadShahCodes/ML-Internship/tree/python/day20_database)
