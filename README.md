@@ -44,5 +44,21 @@ Run: `python main.py`
 | `app/logger.py` | Logging to the screen and to `app.log` |
 | `app/tasks.py` | Two async functions: make tea and make toast |
 
+## Day 20 - Database
+Folder: [day20_database](day20_database)
+
+Install: `pip install sqlalchemy alembic`
+
+Run inside the folder: `python -m alembic upgrade head`, then `python 03_orm.py`
+
+| File | Topic |
+|---|---|
+| `01_connection.py` | Connect to SQLite, create a table, insert, commit, read |
+| `02_sql_injection.py` | Unsafe query and safe query |
+| `03_orm.py` | Add, read, update and delete with SQLAlchemy |
+| `models.py` | `Student` class for the `students` table |
+| `alembic/env.py` | Connects Alembic to the database and the models |
+| `alembic/versions` | Two migrations: create the table, add an email column |
+
 ## Notes
 - [GIT_COMMANDS.md](GIT_COMMANDS.md) - Git commands for branches, pull, stash, naming and commit messages
